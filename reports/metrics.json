@@ -1,0 +1,113 @@
+{
+  "samples": 210,
+  "sweep": [
+    {
+      "k": 2,
+      "inertia": 659.1717544870411,
+      "silhouette": 0.46577247686580914
+    },
+    {
+      "k": 3,
+      "inertia": 430.65897315130076,
+      "silhouette": 0.40072705527512986
+    },
+    {
+      "k": 4,
+      "inertia": 371.30172127754224,
+      "silhouette": 0.32757426605518075
+    },
+    {
+      "k": 5,
+      "inertia": 326.51369538443134,
+      "silhouette": 0.28492975186953856
+    },
+    {
+      "k": 6,
+      "inertia": 289.80403698600225,
+      "silhouette": 0.2797854378466152
+    },
+    {
+      "k": 7,
+      "inertia": 262.97361804973286,
+      "silhouette": 0.2709464554888783
+    },
+    {
+      "k": 8,
+      "inertia": 240.64260305044743,
+      "silhouette": 0.2509742097314636
+    },
+    {
+      "k": 9,
+      "inertia": 223.03442391482352,
+      "silhouette": 0.2570893233860328
+    },
+    {
+      "k": 10,
+      "inertia": 204.31657827759594,
+      "silhouette": 0.2521567007875391
+    }
+  ],
+  "best_silhouette_k": 2,
+  "comparison_k": 3,
+  "adjusted_rand_index": 0.7732937360806309,
+  "clusters": [
+    {
+      "cluster": 1,
+      "size": 72,
+      "means": {
+        "area": 11.85694,
+        "perimeter": 13.24778,
+        "compactness": 0.84825,
+        "kernel_length": 5.23175,
+        "kernel_width": 2.84954,
+        "asymmetry": 4.74239,
+        "groove_length": 5.10172
+      },
+      "variety_counts": [
+        6,
+        0,
+        66
+      ]
+    },
+    {
+      "cluster": 2,
+      "size": 71,
+      "means": {
+        "area": 14.43789,
+        "perimeter": 14.33775,
+        "compactness": 0.8816,
+        "kernel_length": 5.51458,
+        "kernel_width": 3.25923,
+        "asymmetry": 2.70734,
+        "groove_length": 5.1208
+      },
+      "variety_counts": [
+        62,
+        5,
+        4
+      ]
+    },
+    {
+      "cluster": 3,
+      "size": 67,
+      "means": {
+        "area": 18.49537,
+        "perimeter": 16.20343,
+        "compactness": 0.88421,
+        "kernel_length": 6.17569,
+        "kernel_width": 3.69754,
+        "asymmetry": 3.63237,
+        "groove_length": 6.0417
+      },
+      "variety_counts": [
+        2,
+        65,
+        0
+      ]
+    }
+  ],
+  "explained_variance_ratio": [
+    0.7187430265675439,
+    0.17108183528157977
+  ]
+}

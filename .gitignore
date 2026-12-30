@@ -1,0 +1,8 @@
+data/
+runs/
+seeds_dataset.txt
+*.zip
+__pycache__/
+.venv/
+.env*
+*.pyc
